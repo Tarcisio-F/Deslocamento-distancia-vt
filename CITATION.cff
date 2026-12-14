@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se você usar este trabalho, cite-o como abaixo."
+title: "Deslocamento e Distância Percorrida a partir da Velocidade v(t) = t² − t − 6"
+type: software
+authors:
+  - family-names: "Silva"
+    given-names: "Nathan Trolis da"
+  - family-names: "Tomazini Filho"
+    given-names: "Tarcisio"
+  - family-names: "Cypriano"
+    given-names: "Tiago"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/Tarcisio-F/Deslocamento-distancia-vt"
+url: "https://tarcisio-f.github.io/Deslocamento-distancia-vt/"
+abstract: "Análise do deslocamento e da distância total percorrida por um móvel com velocidade v(t) = t² − t − 6 no intervalo de 1 a 4 s, com resolução exata (Teorema Fundamental do Cálculo), conferência numérica (Regra dos Trapézios) e gráfico interativo em Plotly."
+keywords:
+  - cálculo
+  - cinemática
+  - Python
+  - Plotly
+  - ensino de física
